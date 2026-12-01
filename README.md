@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Oussama Promotion Immobilière" width="100%">
+<img src="assets/banner.jpgini" alt="Oussama Promotion Immobilière" width="100%">
 
 **A complete digital platform for an Algiers real estate developer: public website, staff back-office and client mobile app.**
 
@@ -40,33 +40,7 @@ Oussama Promotion Immobilière builds high-end residential projects in and aroun
 - **Role-based access.** Staff see and do only what their role allows, and changes are recorded.
 - **Production deployment.** Containerised services, with automated tests on the API.
 
-## Screens
 
-### Website
-
-<p align="center">
-  <img src="assets/residence.png" alt="Residence page" width="49%">
-  <img src="assets/reservation.png" alt="Reservation flow" width="49%">
-</p>
-
-### Mobile app
-
-<p align="center">
-  <img src="assets/mobile-1.png" alt="Mobile app" width="24%">
-  <img src="assets/mobile-2.png" alt="Mobile app" width="24%">
-  <img src="assets/mobile-3.png" alt="Mobile app" width="24%">
-  <img src="assets/mobile-4.png" alt="Mobile app" width="24%">
-</p>
-
-## Stack
-
-| Layer | Technologies |
-| --- | --- |
-| **Website** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, next-intl |
-| **Back-office** | React 19, Vite, TypeScript, Tailwind CSS 4, React Router, i18next |
-| **Mobile** | Flutter, Riverpod, Firebase (auth, push notifications, storage) |
-| **API** | Node.js, Express 5, MongoDB with Mongoose, Joi, Jest |
-| **Delivery** | Docker |
 
 ## Work with me
 
