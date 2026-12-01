@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpgini" alt="Oussama Promotion Immobilière" width="100%">
+<img src="assets/banner.jpg" alt="Oussama Promotion Immobilière" width="100%">
 
 **A complete digital platform for an Algiers real estate developer: public website, staff back-office and client mobile app.**
 
